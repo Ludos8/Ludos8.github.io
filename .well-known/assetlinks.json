@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "fr.vitrail.tv.essai",
+    "sha256_cert_fingerprints": ["DE:19:74:91:D5:C4:8D:60:C9:D5:21:00:D6:53:B0:EB:DD:38:99:2C:9F:29:9A:E9:E5:08:88:4C:0A:01:92:35"]
+  }
+}]
